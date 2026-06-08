@@ -1,0 +1,74 @@
+VERSIÓN FILTRADA — Solo contenido académico sustantivo
+(Se eliminaron repeticiones, fragmentos inaudibles/ruido de transcripción y muletillas sin contenido)
+
+—
+
+Entonces, en una lectura dirigida que va a ir enfocada en:
+- el objetivo de la investigación,
+- conceptos y teorías,
+- y recomendaciones y conclusiones.
+
+Cada vez que tengamos un artículo frente a nosotros vamos a buscar estas cuatro cosas:
+objetivos de investigación; conceptos y teorías que emplea esa investigación para sustentar
+o dar estructura a su trabajo; resultados a los que llegaron; y qué recomendaciones hacen
+para solucionar ese problema.
+
+Con respecto a los objetivos: ¿qué nos va a permitir reconocer, de 50 objetivos de
+investigación, qué le interesa a la comunidad científica sobre ese tema? Para que esos
+objetivos digan algo, los artículos tienen que estar relacionados con el objetivo de
+investigación de uno. Por ejemplo, en la economía de Grecia, hay que buscar artículos
+que se enfoquen en la cultura política durante el periodo de crisis económica, usando
+palabras clave como "crisis de Grecia", "política económica de Grecia", "política
+económica de Grecia y los años de la crisis".
+
+Entonces, ¿qué nos va a permitir ver los objetivos de investigación cuando tengamos 50
+objetivos? Nos vamos a dar cuenta de qué le interesa a la comunidad científica estudiar
+sobre el tema, o en qué se enfoca.
+
+Otra cosa que tienen que extraer son las categorías de análisis: definan cómo se sostienen
+esos esfuerzos, traten de quedarse con cuatro categorías, ya que muchas veces categorizar
+exhaustivamente sus lecturas les permite avanzar mejor en el comentario.
+
+La idea central es que necesitamos clasificar la información. Cuando se trabaja con grandes
+volúmenes de datos, lo que toca hacer es estadística: hay que contar, clasificar, sacar
+parámetros, medidas de tendencia central, medidas de dispersión, para poder entender lo
+que esconde un conjunto de datos muy voluminoso.
+
+Sobre la ficha de cada artículo: deben recoger autor, objetivo, cita textual y palabra
+clave o categoría analítica. El objetivo no siempre aparece dicho de forma explícita
+("el objetivo de la investigación es..."); a veces se dice como "el propósito", "el fin"
+o "con esta investigación queremos...", y eso también cuenta como un objetivo. La cita
+textual se recoge tal cual está escrita, sin alterarla, y conviene anotar el número de
+página de inmediato para no tener que volver a la lectura después — eso ahorra mucho
+tiempo.
+
+Luego de extraer el objetivo, se crea una palabra clave; puede ser incluso la que el
+propio autor propone en su artículo (los artículos de revista académica suelen traer un
+resumen en español, uno en inglés y, debajo, palabras clave). Por ejemplo, para un
+artículo sobre la crisis griega la palabra clave podría ser "causas de la crisis"; para
+otro, "consecuencias de la crisis"; para otro, "perspectiva macroeconómica de la crisis".
+
+Lo importante es notar cuál palabra se repite siempre para describir el objetivo que
+acaban de leer: si un artículo se parece mucho al anterior, no se inventa una palabra
+clave nueva, se usa la misma. De 50 artículos no se deben generar 50 palabras clave
+distintas — hay que llegar a un número manejable de palabras clave que sirva para
+definir la tendencia del conjunto. No existe una regla fija, pero si son 50 artículos,
+probablemente entre 5 y 10 palabras clave sea suficiente. Esto depende de qué tan
+parecidos sean los artículos entre sí: si se parecen mucho, bastan pocas palabras clave
+(3 o 4 pueden resumir bien el conjunto); si son muy distintos entre sí, hay que usar más.
+
+Esto se relaciona con la idea de dispersión en estadística: si los 50 artículos se
+parecen mucho, la dispersión es baja porque los datos se concentran alrededor de la
+media (la curva sería más alta y angosta); si son muy distintos, la dispersión es mayor
+y la curva sería más achatada.
+
+Entonces: primero se generan las palabras clave de manera libre, leyendo los 50 artículos;
+después hay que reflexionar y agrupar — por ejemplo, si una palabra clave es "causas de
+la crisis" y otra es "origen de la crisis", en realidad son lo mismo, así que se agrupan
+bajo una sola etiqueta. Así se va reduciendo hasta quedar con un número manejable de
+palabras clave (entre 5 y 10).
+
+Con esas palabras clave finales, se puede usar la opción de filtrado de Excel: filtrar
+por palabra clave y contar cuántas veces se repite cada una (por ejemplo, "causas de la
+crisis", "consecuencias", "injerencia internacional"), para así identificar las
+categorías o tendencias dominantes en el conjunto de artículos analizados.

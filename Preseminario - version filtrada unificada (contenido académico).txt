@@ -1,0 +1,169 @@
+PRESEMINARIO — VERSIÓN FILTRADA UNIFICADA (CONTENIDO ACADÉMICO)
+Compilación cronológica de las tres partes de la clase, con solo el contenido académico sustantivo (se eliminaron repeticiones, anécdotas personales, ruido de transcripción y muletillas).
+
+======================================================================
+
+## Parte 1 (Audio 0)
+
+Sobre la diversidad de fuentes informativas:
+La diversidad de fuentes es importantísima a la hora de investigar, porque el acceso a información objetiva varía mucho según el país y el contexto político. El profesor pone su propio caso como ejemplo: cuando buscaba artículos sobre Corea, buscó las palabras clave directamente en coreano y luego verificó que esas fuentes fueran efectivamente coreanas, para acceder a perspectivas locales y no solo a la mirada externa/occidental sobre el tema.
+
+—
+
+Sobre el estado del arte — proceso general:
+Para el estado del arte no basta con reunir toda la literatura disponible; lo importante es clasificar y categorizar la información recopilada. Se trabaja con una "lectura dirigida": se lee sabiendo de antemano qué se quiere encontrar (a diferencia de una lectura libre).
+
+El profesor pide que para el estado del arte se busquen inicialmente 50 artículos. De esos 50, normalmente terminan usándose entre 15 y 20; y de esos 15-20, solo 5 o máximo 10 suelen tener la calidad suficiente para ser citados directamente en la redacción del estado del arte.
+
+El trabajo final debe incluir dos secciones de referencias:
+- Referencias bibliográficas / trabajos citados: las fuentes que efectivamente se usaron y citaron en el texto.
+- Fuentes consultadas: todas las fuentes que se investigaron, hayan sido citadas o no (es decir, los 50 artículos consultados inicialmente, aunque solo se haya usado una parte de ellos).
+
+—
+
+Sobre qué se busca en una lectura dirigida — el estado del arte no es un resumen:
+Un estado del arte no consiste en resumir lo que dicen los artículos, sino en analizar los avances de investigación sobre un tema determinado: evaluar qué tanto ha avanzado la investigación sobre ese problema, qué cosas se han investigado, qué cosas se han dejado de investigar, cuáles han sido los énfasis de esa investigación y desde dónde (desde qué países, perspectivas o posiciones) se ha escrito sobre el tema.
+
+Ejemplos que ilustra el profesor:
+- Sobre la proliferación de armas nucleares y los tratados (tomando a Japón como caso): hay que indagar qué se ha investigado y qué se ha dejado de investigar, y notar que la producción académica sobre el tema suele estar marcada por visiones occidentales/europeas, lo cual implica intereses y perspectivas particulares, distintos de los que tendrían los propios afectados si reflexionaran sobre su propia situación.
+- Sobre la guerra civil en Túnez: igualmente, importa identificar qué se ha estudiado, qué se ha dejado de lado y cuáles han sido los énfasis de esa investigación.
+- Sobre la crisis venezolana: el profesor señala que la academia todavía no ha producido un desarrollo amplio sobre lo ocurrido en Venezuela, en parte porque las universidades del país fueron destruidas (y se están recuperando lentamente) — lo cual plantea la pregunta de quién estaba en condiciones de pensar y reflexionar sobre esos problemas mientras ocurrían, y desde dónde se ha terminado escribiendo sobre ellos. Dónde se escribe sobre un problema dice algo sobre cómo se ha pensado ese problema.
+
+La importancia de preguntar "¿a quién le interesa este tema?": en sociología, por ejemplo, hay temas que son relevantes académicamente pero no forman parte de la opinión pública (o viceversa), lo cual revela algo sobre cómo está dividida una sociedad respecto a determinados asuntos. De manera similar, conviene preguntarse desde qué países se escribe sobre un problema — si son países desarrollados o también de América Latina — porque eso también es indicativo de a quién le interesa el tema y desde qué posición se aborda.
+
+—
+
+Ejemplo extendido — trabajo comunitario y sesgos en la selección de participantes:
+El profesor relata su experiencia trabajando con organizaciones que buscan acercarse a comunidades para implementar proyectos: las agencias suelen llegar, hablar con líderes locales, convocar a la comunidad y avanzar con el proyecto. El problema de este abordaje es que termina filtrando el proyecto según el liderazgo local, que muchas veces es un liderazgo impuesto y no representa a toda la comunidad, sino solo a una parte.
+
+Además, decisiones aparentemente neutrales —como el horario de una convocatoria— terminan determinando quién participa y quién no: convocar en la mañana excluye a quienes trabajan; convocar de cierta manera privilegia a ciertos grupos etarios (adultos mayores frente a jóvenes, por ejemplo). Si no se piensan esos detalles, el proyecto termina beneficiando solo a un determinado tipo de personas.
+
+Como ejemplo concreto, el profesor menciona una comunidad en Tucupita: era una zona predominantemente criolla dentro de una región (Delta) de mayoría indígena. La población indígena vivía en la peor zona de la comunidad y, a pesar de haber sido convocada, quienes terminaban asistiendo a las reuniones eran los criollos — los indígenas se mantenían al margen, en condiciones precarias (niños enfermos, etc.), por razones vinculadas a cómo se organizaban esas convocatorias y a las dinámicas sociales del lugar.
+
+La conclusión que extrae de este ejemplo es que quedarse con una sola visión de las cosas produce una visión distorsionada de la realidad — y que esto no ocurre solo a escala de una pequeña comunidad, sino que puede ocurrir en cualquier grupo (incluido el de los propios estudiantes), donde se tiende a relacionarse y a obtener información solo de personas similares a uno mismo.
+
+—
+
+Pregunta de una estudiante y respuesta del profesor (caso aplicado — la crisis griega y el estadio olímpico):
+Una estudiante plantea que su investigación podría enfocarse en los efectos estructurales de la crisis griega, tomando como ejemplo el Estadio Olímpico construido para los Juegos Olímpicos de 2004 — una inversión que, según algunas lecturas, contribuyó a la crisis posterior.
+
+El profesor aclara el enfoque correcto para un estado del arte: no se trata de investigar si el estadio fue realmente la causa (o un síntoma) de la crisis, ni los detalles del fenómeno en sí, sino de analizar cómo los investigadores académicos han abordado ese fenómeno — es decir, qué tan importante resultó ese tema para la comunidad académica (a diferencia de su relevancia mediática o periodística). Algunos autores pueden haberlo tratado como un aspecto central de la crisis, mientras que otros pueden haberlo descartado como una mera excusa, señalando que el verdadero problema estaba en otro lado. Lo que interesa al estado del arte es justamente esa diversidad de interpretaciones académicas y el peso relativo que cada una le ha dado al tema — no determinar cuál interpretación es la correcta.
+
+======================================================================
+
+## Parte 2 (Audio 1)
+
+Entonces, en una lectura dirigida que va a ir enfocada en:
+- el objetivo de la investigación,
+- conceptos y teorías,
+- y recomendaciones y conclusiones.
+
+Cada vez que tengamos un artículo frente a nosotros vamos a buscar estas cuatro cosas:
+objetivos de investigación; conceptos y teorías que emplea esa investigación para sustentar
+o dar estructura a su trabajo; resultados a los que llegaron; y qué recomendaciones hacen
+para solucionar ese problema.
+
+Con respecto a los objetivos: ¿qué nos va a permitir reconocer, de 50 objetivos de
+investigación, qué le interesa a la comunidad científica sobre ese tema? Para que esos
+objetivos digan algo, los artículos tienen que estar relacionados con el objetivo de
+investigación de uno. Por ejemplo, en la economía de Grecia, hay que buscar artículos
+que se enfoquen en la cultura política durante el periodo de crisis económica, usando
+palabras clave como "crisis de Grecia", "política económica de Grecia", "política
+económica de Grecia y los años de la crisis".
+
+Entonces, ¿qué nos va a permitir ver los objetivos de investigación cuando tengamos 50
+objetivos? Nos vamos a dar cuenta de qué le interesa a la comunidad científica estudiar
+sobre el tema, o en qué se enfoca.
+
+Otra cosa que tienen que extraer son las categorías de análisis: definan cómo se sostienen
+esos esfuerzos, traten de quedarse con cuatro categorías, ya que muchas veces categorizar
+exhaustivamente sus lecturas les permite avanzar mejor en el comentario.
+
+La idea central es que necesitamos clasificar la información. Cuando se trabaja con grandes
+volúmenes de datos, lo que toca hacer es estadística: hay que contar, clasificar, sacar
+parámetros, medidas de tendencia central, medidas de dispersión, para poder entender lo
+que esconde un conjunto de datos muy voluminoso.
+
+Sobre la ficha de cada artículo: deben recoger autor, objetivo, cita textual y palabra
+clave o categoría analítica. El objetivo no siempre aparece dicho de forma explícita
+("el objetivo de la investigación es..."); a veces se dice como "el propósito", "el fin"
+o "con esta investigación queremos...", y eso también cuenta como un objetivo. La cita
+textual se recoge tal cual está escrita, sin alterarla, y conviene anotar el número de
+página de inmediato para no tener que volver a la lectura después — eso ahorra mucho
+tiempo.
+
+Luego de extraer el objetivo, se crea una palabra clave; puede ser incluso la que el
+propio autor propone en su artículo (los artículos de revista académica suelen traer un
+resumen en español, uno en inglés y, debajo, palabras clave). Por ejemplo, para un
+artículo sobre la crisis griega la palabra clave podría ser "causas de la crisis"; para
+otro, "consecuencias de la crisis"; para otro, "perspectiva macroeconómica de la crisis".
+
+Lo importante es notar cuál palabra se repite siempre para describir el objetivo que
+acaban de leer: si un artículo se parece mucho al anterior, no se inventa una palabra
+clave nueva, se usa la misma. De 50 artículos no se deben generar 50 palabras clave
+distintas — hay que llegar a un número manejable de palabras clave que sirva para
+definir la tendencia del conjunto. No existe una regla fija, pero si son 50 artículos,
+probablemente entre 5 y 10 palabras clave sea suficiente. Esto depende de qué tan
+parecidos sean los artículos entre sí: si se parecen mucho, bastan pocas palabras clave
+(3 o 4 pueden resumir bien el conjunto); si son muy distintos entre sí, hay que usar más.
+
+Esto se relaciona con la idea de dispersión en estadística: si los 50 artículos se
+parecen mucho, la dispersión es baja porque los datos se concentran alrededor de la
+media (la curva sería más alta y angosta); si son muy distintos, la dispersión es mayor
+y la curva sería más achatada.
+
+Entonces: primero se generan las palabras clave de manera libre, leyendo los 50 artículos;
+después hay que reflexionar y agrupar — por ejemplo, si una palabra clave es "causas de
+la crisis" y otra es "origen de la crisis", en realidad son lo mismo, así que se agrupan
+bajo una sola etiqueta. Así se va reduciendo hasta quedar con un número manejable de
+palabras clave (entre 5 y 10).
+
+Con esas palabras clave finales, se puede usar la opción de filtrado de Excel: filtrar
+por palabra clave y contar cuántas veces se repite cada una (por ejemplo, "causas de la
+crisis", "consecuencias", "injerencia internacional"), para así identificar las
+categorías o tendencias dominantes en el conjunto de artículos analizados.
+
+======================================================================
+
+## Parte 3 (Audio 2)
+
+Continuación del ejercicio práctico de categorización (ejemplo aplicado):
+
+Ejemplo de categoría: "Actores fundamentales de la crisis". Supongamos que un artículo tuvo como objetivo identificar quiénes fueron los actores fundamentales de la crisis de Serbia y del daño sanitario; ese artículo se ubicaría en esa categoría.
+
+Otra categoría posible: "factores internos de la crisis".
+
+Ejemplo de depuración de categorías: el profesor relata que él mismo tenía 5 categorías iniciales, y notó que tenía una llamada "consecuencia social", otra "consecuencia cultural" y otra "consecuencia política". Decidió agruparlas en una sola: "consecuencia de la crisis", para disminuir la dimensionalidad o variabilidad de los datos.
+
+Sobre la estadística y los promedios: cuando se reduce la varianza o variabilidad de los datos, el análisis se vuelve más sencillo; pero la estadística también es criticada porque intenta resumir toda la información en un valor promedio, y ese promedio muchas veces no representa realmente a nadie en específico (un promedio de edad de 17,5 años no significa que exista una persona con esa edad exacta). Aun así, las medidas de tendencia central son útiles para trabajar con poblaciones grandes.
+
+Ejercicio de conteo de palabras clave/categorías (ejemplo del profesor sobre su propio trabajo):
+- "Causas de la crisis": aparece 10 veces
+- "Consecuencias de la crisis": aparece varias veces
+- "Injerencia internacional": aparece 2 veces
+- "Actores fundamentales": aparece 15 veces
+- "Factores internos de la crisis": categoría que requiere refinar más la búsqueda
+
+Sobre el uso de inteligencia artificial en el curso: el profesor advierte que va a evaluar al final del curso que cada quien explique cómo usó la IA — no para que esta haga el trabajo completo, sino para que ayude a organizar la información. Si alguien entrega un trabajo "perfecto" hecho enteramente con IA sin poder explicar el proceso, la calificación será cero.
+
+Sobre el proceso de filtrado progresivo de artículos (ejemplo aplicado a la guerra civil en Túnez):
+La investigación sobre un tema se enfoca principalmente en ciertos aspectos fundamentales; de la preselección inicial se pasa de 50 artículos a un número menor (en el ejemplo: de 50 a un rango como 18-43, luego a 18, y finalmente a unos 10). El criterio para quedarse con unos pocos es la "saturación": cuando varios artículos dicen básicamente lo mismo sobre un mismo factor (por ejemplo, varios autores señalando el mismo "factor interno" de la crisis), no hace falta citarlos todos — basta con uno o dos que lo expresen mejor, porque agregar más no aporta información nueva.
+
+Analogía con la investigación cualitativa en ciencias sociales: el profesor compara esto con su experiencia haciendo consultorías con miles de entrevistas — se llega a un punto de saturación en el que las nuevas entrevistas ya no aportan información nueva, y entonces basta con seleccionar las que mejor resumen el conjunto (en su ejemplo, de cientos de entrevistas se quedó con apenas tres que resumían bien el conjunto).
+
+Resumen del proceso de filtrado: de 50 artículos iniciales se va reduciendo progresivamost a un número manejable (el profesor menciona ejemplos de trayectorias como pasar de 50 a 30, y de ahí a 15 o algo similar), y ese proceso de ir filtrando información lleva su tiempo, su técnica y su arte propio.
+
+Estructura del trabajo final — el "estado del arte" se construye en cuatro cuadros, cada uno correspondiente a una de las cuatro cosas que se buscan en cada artículo:
+1. Cuadro de objetivos
+2. Cuadro de conceptos y teorías
+3. Cuadro de resultados
+4. Cuadro de recomendaciones
+
+Procedimiento detallado para construir estos cuadros (explicado paso a paso):
+- Se buscan 50 artículos sin revisarlos exhaustivamente al principio — basta con mirar el título y el resumen para decidir si el artículo se relaciona con el tema de investigación; si se parece, se guarda.
+- Luego se hace un cuadro: cada artículo ocupa una fila (50 filas en total).
+- Primer cuadro — objetivos: se lee cada artículo completo, se identifica el objetivo de investigación, se extrae como cita textual, se parafrasea, y se le asigna una palabra clave. Esto se repite las 50 veces.
+- Segundo cuadro — conceptos y teorías: se usan los mismos 50 artículos. Se buscan los conceptos que cada autor utiliza para definir su investigación — es decir, los conceptos sin los cuales no se podría entender esa investigación (por ejemplo, si alguien investiga sobre política fiscal, tendría que buscar la definición de "política fiscal" que usan los autores). Se identifica un concepto principal por lectura, se cita textualmente (los conceptos no suelen parafrasearse, a diferencia de los objetivos) y se le asigna una palabra clave que sí puede parafrasear el concepto.
+- Después de completar el cuadro de objetivos, se regresa a depurar las palabras clave: si existían, por ejemplo, "consecuencia social de la crisis", "consecuencia cultural de la crisis" y "consecuencia política de la crisis", se agrupan en una sola etiqueta — "consecuencia de la crisis" — para reducir la dimensionalidad. Luego se cuenta cuántas veces se repitió cada palabra clave final, y se conservan las que mejor representan al conjunto. Una palabra clave que solo aparece dos veces (como "injerencia internacional" en el ejemplo) puede no ser relevante para la tendencia general, aunque eso no significa que carezca de importancia en sí misma — depende de qué tan representativa sea del conjunto analizado.
+
+======================================================================

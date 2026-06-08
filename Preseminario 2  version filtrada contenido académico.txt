@@ -1,0 +1,43 @@
+VERSIÓN FILTRADA — Solo contenido académico sustantivo
+(Se eliminaron repeticiones, fragmentos inaudibles/ruido de transcripción, conteos numéricos sin contexto y muletillas sin contenido)
+
+—
+
+Continuación del ejercicio práctico de categorización (ejemplo aplicado):
+
+Ejemplo de categoría: "Actores fundamentales de la crisis". Supongamos que un artículo tuvo como objetivo identificar quiénes fueron los actores fundamentales de la crisis de Serbia y del daño sanitario; ese artículo se ubicaría en esa categoría.
+
+Otra categoría posible: "factores internos de la crisis".
+
+Ejemplo de depuración de categorías: el profesor relata que él mismo tenía 5 categorías iniciales, y notó que tenía una llamada "consecuencia social", otra "consecuencia cultural" y otra "consecuencia política". Decidió agruparlas en una sola: "consecuencia de la crisis", para disminuir la dimensionalidad o variabilidad de los datos.
+
+Sobre la estadística y los promedios: cuando se reduce la varianza o variabilidad de los datos, el análisis se vuelve más sencillo; pero la estadística también es criticada porque intenta resumir toda la información en un valor promedio, y ese promedio muchas veces no representa realmente a nadie en específico (un promedio de edad de 17,5 años no significa que exista una persona con esa edad exacta). Aun así, las medidas de tendencia central son útiles para trabajar con poblaciones grandes.
+
+Ejercicio de conteo de palabras clave/categorías (ejemplo del profesor sobre su propio trabajo):
+- "Causas de la crisis": aparece 10 veces
+- "Consecuencias de la crisis": aparece varias veces
+- "Injerencia internacional": aparece 2 veces
+- "Actores fundamentales": aparece 15 veces
+- "Factores internos de la crisis": categoría que requiere refinar más la búsqueda
+
+Sobre el uso de inteligencia artificial en el curso: el profesor advierte que va a evaluar al final del curso que cada quien explique cómo usó la IA — no para que esta haga el trabajo completo, sino para que ayude a organizar la información. Si alguien entrega un trabajo "perfecto" hecho enteramente con IA sin poder explicar el proceso, la calificación será cero.
+
+Sobre el proceso de filtrado progresivo de artículos (ejemplo aplicado a la guerra civil en Túnez):
+La investigación sobre un tema se enfoca principalmente en ciertos aspectos fundamentales; de la preselección inicial se pasa de 50 artículos a un número menor (en el ejemplo: de 50 a un rango como 18-43, luego a 18, y finalmente a unos 10). El criterio para quedarse con unos pocos es la "saturación": cuando varios artículos dicen básicamente lo mismo sobre un mismo factor (por ejemplo, varios autores señalando el mismo "factor interno" de la crisis), no hace falta citarlos todos — basta con uno o dos que lo expresen mejor, porque agregar más no aporta información nueva.
+
+Analogía con la investigación cualitativa en ciencias sociales: el profesor compara esto con su experiencia haciendo consultorías con miles de entrevistas — se llega a un punto de saturación en el que las nuevas entrevistas ya no aportan información nueva, y entonces basta con seleccionar las que mejor resumen el conjunto (en su ejemplo, de cientos de entrevistas se quedó con apenas tres que resumían bien el conjunto).
+
+Resumen del proceso de filtrado: de 50 artículos iniciales se va reduciendo progresivamost a un número manejable (el profesor menciona ejemplos de trayectorias como pasar de 50 a 30, y de ahí a 15 o algo similar), y ese proceso de ir filtrando información lleva su tiempo, su técnica y su arte propio.
+
+Estructura del trabajo final — el "estado del arte" se construye en cuatro cuadros, cada uno correspondiente a una de las cuatro cosas que se buscan en cada artículo:
+1. Cuadro de objetivos
+2. Cuadro de conceptos y teorías
+3. Cuadro de resultados
+4. Cuadro de recomendaciones
+
+Procedimiento detallado para construir estos cuadros (explicado paso a paso):
+- Se buscan 50 artículos sin revisarlos exhaustivamente al principio — basta con mirar el título y el resumen para decidir si el artículo se relaciona con el tema de investigación; si se parece, se guarda.
+- Luego se hace un cuadro: cada artículo ocupa una fila (50 filas en total).
+- Primer cuadro — objetivos: se lee cada artículo completo, se identifica el objetivo de investigación, se extrae como cita textual, se parafrasea, y se le asigna una palabra clave. Esto se repite las 50 veces.
+- Segundo cuadro — conceptos y teorías: se usan los mismos 50 artículos. Se buscan los conceptos que cada autor utiliza para definir su investigación — es decir, los conceptos sin los cuales no se podría entender esa investigación (por ejemplo, si alguien investiga sobre política fiscal, tendría que buscar la definición de "política fiscal" que usan los autores). Se identifica un concepto principal por lectura, se cita textualmente (los conceptos no suelen parafrasearse, a diferencia de los objetivos) y se le asigna una palabra clave que sí puede parafrasear el concepto.
+- Después de completar el cuadro de objetivos, se regresa a depurar las palabras clave: si existían, por ejemplo, "consecuencia social de la crisis", "consecuencia cultural de la crisis" y "consecuencia política de la crisis", se agrupan en una sola etiqueta — "consecuencia de la crisis" — para reducir la dimensionalidad. Luego se cuenta cuántas veces se repitió cada palabra clave final, y se conservan las que mejor representan al conjunto. Una palabra clave que solo aparece dos veces (como "injerencia internacional" en el ejemplo) puede no ser relevante para la tendencia general, aunque eso no significa que carezca de importancia en sí misma — depende de qué tan representativa sea del conjunto analizado.
